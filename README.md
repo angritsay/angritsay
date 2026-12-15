@@ -17,17 +17,25 @@ Now designing at Eunice. Based on Koh Phangan, working remotely.
 | Use the Claude skills I run every week: growth strategy, a blunt critic, game feel, post cards | [nastia-stack](https://github.com/angritsay/nastia-stack) |
 | Look for a job with Claude and never get caught on a made-up number | [job-hunt-kit](https://github.com/angritsay/job-hunt-kit) |
 
-Every repo has the same shape: a two-minute start, an `AGENTS.md` your agent follows, one worked example, and nothing hidden.
+25 Claude skills in total. Every repo has a two-minute start, an `AGENTS.md` your agent follows, and a worked example you can read before you install anything.
+
+## Watch one app go through all of it
+
+Tidepool is a made-up iPhone app for open-water swimmers. The kits take it from the first call to launch posts, and every file it produced is in the repos:
+
+1. **First call → PRD.** A kickoff call becomes a [PRD](https://github.com/angritsay/meeting-to-prd/blob/main/examples/tidepool/prd.md). The second call moves the alert time and floats a paywall, and the [impact check](https://github.com/angritsay/meeting-to-prd/blob/main/examples/tidepool/impact.md) shows exactly what moves. The agent gets a [design brief](https://github.com/angritsay/meeting-to-prd/blob/main/examples/tidepool/design-brief.md) before it builds.
+2. **Build → App Review.** A [risk report](https://github.com/angritsay/app-release-kit/blob/main/examples/tidepool/ship-ready-report.md) before submitting, [review notes](https://github.com/angritsay/app-release-kit/blob/main/examples/tidepool/review-notes.md) for Apple, store texts that pass a length checker, and a [release sweep](https://github.com/angritsay/app-release-kit/blob/main/examples/tidepool/release-sweep.md) of every page that still shows the old version.
+3. **Launch → posts.** A [growth brief](https://github.com/angritsay/nastia-stack/blob/main/examples/tidepool/growth-brief.md), a [critic review](https://github.com/angritsay/nastia-stack/blob/main/examples/tidepool/critic-review.md) with a kill test, and post cards rendered from one brand file:
+
+<img src="https://github.com/angritsay/nastia-stack/raw/main/examples/tidepool/cards/alerts-number.jpg" width="240" alt="A post card rendered by card-studio for the Tidepool example">
+
+4. **And the designer behind it looks for a job.** Ines, also made up, builds her [claims file](https://github.com/angritsay/job-hunt-kit/blob/main/examples/ines/claims.md), a [case](https://github.com/angritsay/job-hunt-kit/blob/main/examples/ines/case-tide-alerts.md) and a [one-page CV](https://github.com/angritsay/job-hunt-kit/blob/main/examples/ines/cv.pdf) where every number has a source.
 
 ## Three rules I don't break
 
 1. **Rules before code.** A PRD, design rules and a claims file come first. Then agents build.
 2. **Every number has a source.** If I can't point to it, it doesn't ship.
 3. **Nothing ships unreviewed.** Screens get a review board, releases get a dry run, plans get a critic.
-
-## Small things I made to learn
-
-[thaitank](https://github.com/angritsay/thaitank) · [matchup-briefing](https://github.com/angritsay/matchup-briefing) · [matchup-lab](https://github.com/angritsay/matchup-lab) · [prompt-guess-lol](https://github.com/angritsay/prompt-guess-lol)
 
 ## Hiring a designer who builds with agents?
 
