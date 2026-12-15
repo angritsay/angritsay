@@ -40,7 +40,7 @@ Tidepool is a made-up iPhone app for open-water swimmers. The kits take it from 
 
 ## Say hi
 
-My portfolio is an onboarding you can ask questions: **[angritsay.github.io](https://angritsay.github.io)**
+My work, case by case: **[nastiadesigns.com/work](https://nastiadesigns.com/work)**
 
 [LinkedIn](https://www.linkedin.com/in/gritsay-design) · gritsay.design@gmail.com
 
