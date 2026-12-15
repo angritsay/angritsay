@@ -2,7 +2,7 @@
 
 **AI agents can build an app in weeks. I make it earn.**
 
-I'm a product designer, 12 years in, and I design how products make money. At GoodNotes, an app with 25M+ users, I designed the marketplace that earned $1M in its first year. At MOBA Trainer I led monetization when soft paywalls lifted new-user conversion by 30 to 40%, a team result, and we tested prices by raising them every five buyers. Its iPhone app was written mostly by agents: 764 of 1,070 commits in October 2026, and first commit to App Store review in under a month.
+I'm a product designer, 12 years in, and I design how products make money. At GoodNotes, an app with 25M+ users, I designed the marketplace that earned $1M in its first year. At MOBA Trainer I lead product, design and monetization. I designed Puzzle Rush, a campaign with Ubisoft where 16,517 of 52,964 visitors (75.5%) left their email, and we tested coaching prices by raising them every five buyers. Its iPhone app went from first commit to the App Store in 30 days, with 1,295 of its 1,613 commits written or co-written by Claude (by 15 Dec 2026). My own app, [Jingjok](https://jingjok.app), took 57 days, and every plan in it is priced against what its AI costs to serve.
 
 Agents write code fast. They also write "unlimited" on a paywall, promise what the plan doesn't give, and ship a plan that costs more than it earns. This GitHub is the rules and tools I use so that doesn't happen.
 
